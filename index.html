@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Satyendra Sahu – Telecommunication Engineer, Indian Railways</title>
+<meta name="claude:search" content="Personal profile website of Satyendra Sahu, a telecommunication engineer at Indian Railways. One scrolling page with an introduction, areas of work and contact details, styled with a railway track motif and a blinking signal light. Also known as a portfolio, resume page or personal homepage.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Satyendra Sahu, telecommunication engineer at Indian Railways.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f5f8; --ink:#14202e; --muted:#4c5b6c; --rail:#14202e; --sleeper:#b9c3cf;
+  --blue:#0b3f8f; --signal:#d4261c; --line:#cdd5de;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1823; --ink:#e8edf3; --muted:#9fb0c2; --rail:#e8edf3; --sleeper:#33465a;
+    --blue:#7fb0ff; --signal:#ff5a4d; --line:#2a3a4c; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1823; --ink:#e8edf3; --muted:#9fb0c2; --rail:#e8edf3; --sleeper:#33465a;
+  --blue:#7fb0ff; --signal:#ff5a4d; --line:#2a3a4c; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.7 "Source Serif 4",Georgia,serif}
+main{max-width:46rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,.sans{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+.hero{padding:clamp(4rem,14vh,8rem) 0 2.5rem}
+.role{display:flex;align-items:center;gap:.7rem;margin:0 0 1.2rem;color:var(--muted);font:500 1rem Archivo,Arial,sans-serif}
+.lamp{width:.9rem;height:.9rem;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px color-mix(in srgb,var(--signal) 25%,transparent);animation:blink 2.4s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{margin:0;font-weight:800;font-size:clamp(2.8rem,11vw,5.6rem);line-height:.98;letter-spacing:-.02em}
+.lead{max-width:34rem;margin:1.6rem 0 0;font-size:1.25rem;color:var(--muted)}
+
+.track{height:34px;margin:2.5rem 0 0;position:relative;
+  background:repeating-linear-gradient(90deg,var(--sleeper) 0 10px,transparent 10px 30px);
+  background-size:100% 100%}
+.track::before,.track::after{content:"";position:absolute;left:0;right:0;height:4px;background:var(--rail)}
+.track::before{top:6px}.track::after{bottom:6px}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{margin:0 0 1.2rem;font-weight:800;font-size:1.7rem;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:38rem}
+
+.work{list-style:none;margin:0;padding:0;max-width:38rem}
+.work li{padding:1rem 0 1rem 1.4rem;border-left:4px solid var(--blue);margin-bottom:.9rem}
+.work strong{display:block;font:800 1.1rem Archivo,Arial,sans-serif}
+.work span{color:var(--muted)}
+
+.contact a{display:inline-block;margin:.3rem 1.2rem .3rem 0;font:500 1.05rem Archivo,Arial,sans-serif}
+footer{padding:2.5rem 0 3rem;color:var(--muted);font:500 .9rem Archivo,Arial,sans-serif}
+.bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.16;pointer-events:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bg{opacity:.1}}
+:root[data-theme="dark"] .bg{opacity:.1}
+@media (prefers-reduced-motion:reduce){.lamp{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg class="bg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="tree"><rect x="-5" y="0" width="10" height="46" fill="#6b4f3a"/><circle cx="0" cy="-6" r="28" fill="#2f7d3a"/><circle cx="-18" cy="12" r="19" fill="#3a8c45"/><circle cx="18" cy="12" r="19" fill="#3a8c45"/></g>
+    <g id="coach"><rect width="150" height="64" rx="7" fill="#e9eef5"/><rect y="40" width="150" height="10" fill="#0b3f8f"/><rect x="14" y="12" width="22" height="18" rx="3" fill="#5b86c4"/><rect x="46" y="12" width="22" height="18" rx="3" fill="#5b86c4"/><rect x="78" y="12" width="22" height="18" rx="3" fill="#5b86c4"/><rect x="110" y="12" width="22" height="18" rx="3" fill="#5b86c4"/><circle cx="26" cy="70" r="9" fill="#333"/><circle cx="124" cy="70" r="9" fill="#333"/></g>
+  </defs>
+  <path d="M0 380 Q200 290 430 355 T820 335 T1200 320 V600 H0Z" fill="#7cb877"/>
+  <path d="M0 440 Q300 365 600 425 T1200 405 V600 H0Z" fill="#58a05a"/>
+  <use href="#tree" transform="translate(90 420)"/><use href="#tree" transform="translate(210 440) scale(.8)"/>
+  <use href="#tree" transform="translate(520 430) scale(.9)"/><use href="#tree" transform="translate(760 425)"/>
+  <use href="#tree" transform="translate(900 440) scale(.75)"/><use href="#tree" transform="translate(1090 415) scale(1.1)"/>
+  <rect y="520" width="1200" height="80" fill="#3f8a48"/>
+  <g transform="translate(130 466)">
+    <rect width="160" height="64" rx="9" fill="#0b3f8f"/><rect x="100" y="8" width="44" height="26" rx="4" fill="#9cc0f0"/><rect y="40" width="160" height="9" fill="#d4261c"/>
+    <circle cx="28" cy="70" r="9" fill="#333"/><circle cx="130" cy="70" r="9" fill="#333"/>
+  </g>
+  <use href="#coach" transform="translate(298 466)"/><use href="#coach" transform="translate(456 466)"/><use href="#coach" transform="translate(614 466)"/><use href="#coach" transform="translate(772 466)"/>
+  <rect y="541" width="1200" height="5" fill="#555"/>
+  <rect y="553" width="1200" height="5" fill="#555"/>
+</svg>
+<main>
+  <header class="hero">
+    <p class="role"><span class="lamp" aria-hidden="true"></span>Telecommunication Engineer, Indian Railways</p>
+    <h1>Satyendra Sahu</h1>
+    <p class="lead">I work on the communication systems that keep trains, control rooms and stations connected.</p>
+    <div class="track" aria-hidden="true"></div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m a telecommunication engineer with Indian Railways. My work is to keep railway communication reliable, so the people running the network can speak to each other and see what is happening on the line.</p>
+    <p>I care about dependable systems, clear documentation and teams that fix faults fast.</p>
+  </section>
+
+  <section id="work">
+    <h2>What I work on</h2>
+    <ul class="work">
+      <li><strong>Railway communication networks</strong><span>Voice and data links between stations, control offices and trains.</span></li>
+      <li><strong>Optical fibre and transmission</strong><span>Laying, testing and maintaining the backbone that carries railway traffic.</span></li>
+      <li><strong>Station and passenger systems</strong><span>Public address, train information displays and CCTV.</span></li>
+      <li><strong>Fault response and maintenance</strong><span>Finding the cause quickly and restoring service with minimal disruption.</span></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p>For questions about my work or to connect professionally:</p>
+    <a href="mailto:satyendra3585@gmail.com">satyendra3585@gmail.com</a>
+    <a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+  </section>
+
+  <footer>© 2026 Satyendra Sahu</footer>
+</main>
+</body>
+</html>
